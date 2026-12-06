@@ -1,0 +1,82 @@
+{
+  "_ghi_chu": "Sản phẩm mô phỏng của FinLab Bank, không phải sản phẩm thật",
+  "san_pham": [
+    {
+      "ma": "SP01",
+      "nhom": "Tài khoản",
+      "ten": "Tài khoản thanh toán FinLab",
+      "mo_ta": "Mở trực tuyến, miễn phí chuyển khoản trong nước",
+      "noi_bat": [
+        "eKYC trực tuyến",
+        "VietQR",
+        "Thông báo tức thời"
+      ]
+    },
+    {
+      "ma": "SP02",
+      "nhom": "Tiết kiệm",
+      "ten": "Tiết kiệm trực tuyến",
+      "mo_ta": "Gửi, rút trên ứng dụng; lãi suất tham khảo theo kỳ hạn",
+      "noi_bat": [
+        "Kỳ hạn 1–36 tháng",
+        "Tất toán trực tuyến"
+      ]
+    },
+    {
+      "ma": "SP03",
+      "nhom": "Vay",
+      "ten": "Vay tiêu dùng tín chấp",
+      "mo_ta": "Tính trước lịch trả nợ, minh bạch phí",
+      "noi_bat": [
+        "Bảng tính khoản vay",
+        "Hồ sơ trực tuyến"
+      ]
+    },
+    {
+      "ma": "SP04",
+      "nhom": "Thẻ",
+      "ten": "Thẻ ghi nợ phi vật lý",
+      "mo_ta": "Phát hành tức thì trên ứng dụng, khóa mở thẻ một chạm",
+      "noi_bat": [
+        "Token hóa",
+        "Giới hạn chi tiêu"
+      ]
+    },
+    {
+      "ma": "SP05",
+      "nhom": "Đầu tư",
+      "ten": "Danh mục đầu tư mô phỏng",
+      "mo_ta": "Theo dõi danh mục và hiệu suất trên dashboard",
+      "noi_bat": [
+        "Biểu đồ",
+        "Phân bổ tài sản"
+      ]
+    }
+  ],
+  "lai_suat_tiet_kiem_tham_khao": [
+    {
+      "ky_han_thang": 1,
+      "lai_suat_nam_phan_tram": 3.2
+    },
+    {
+      "ky_han_thang": 3,
+      "lai_suat_nam_phan_tram": 3.6
+    },
+    {
+      "ky_han_thang": 6,
+      "lai_suat_nam_phan_tram": 4.8
+    },
+    {
+      "ky_han_thang": 12,
+      "lai_suat_nam_phan_tram": 5.6
+    },
+    {
+      "ky_han_thang": 24,
+      "lai_suat_nam_phan_tram": 5.9
+    },
+    {
+      "ky_han_thang": 36,
+      "lai_suat_nam_phan_tram": 6.0
+    }
+  ]
+}

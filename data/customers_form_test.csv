@@ -1,0 +1,11 @@
+ma_ca,ho_ten,ngay_sinh,email,so_dien_thoai,mo_ta,ket_qua_mong_doi
+T01,Nguyễn Minh An,2001-05-14,an.nguyen@finlab.test,0000123456,Hợp lệ,Chấp nhận
+T02,,2000-01-01,trong.ten@finlab.test,0000123457,Thiếu họ tên,Từ chối: bắt buộc nhập họ tên
+T03,Trần Thu Hà,2012-03-02,ha.tran@finlab.test,0000123458,Chưa đủ 18 tuổi,Từ chối: chưa đủ tuổi mở tài khoản trực tuyến
+T04,Lê Quang Huy,1999-07-20,le.huy@@finlab,0000123459,Email sai định dạng,Từ chối: email không hợp lệ
+T05,Phạm Ngọc Lan,1998-11-30,lan.pham@finlab.test,12345,Số điện thoại quá ngắn,Từ chối: số điện thoại phải đủ 10 chữ số
+T06,<script>alert(1)</script>,1995-02-02,xss@finlab.test,0000123460,Chuỗi chứa mã kịch bản,Từ chối hoặc mã hóa đầu ra; không thực thi
+T07,Đỗ Thị Mai,1990-02-30,mai.do@finlab.test,0000123461,Ngày không tồn tại,Từ chối: ngày sinh không hợp lệ
+T08,Vũ Đức Long,1988-09-09,long.vu@finlab.test,0000123462,Trùng email với KH đã có (T01 sau khi sửa),Kiểm tra trùng ở máy chủ (TH8)
+T09,Hoàng Gia Bảo,2008-11-29,bao.hoang@finlab.test,0000123463,Vừa đủ 18 tuổi tính đến 29/11/2026,Chấp nhận nếu ngày kiểm tra là 29/11/2026
+T10,   Ngô Thanh Tâm   ,2002-04-04, TAM.NGO@FINLAB.TEST ,0000 123 464,"Khoảng trắng, chữ hoa","Chuẩn hóa: cắt khoảng trắng, email chữ thường"

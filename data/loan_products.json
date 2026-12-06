@@ -1,0 +1,81 @@
+{
+  "_ghi_chu": "Lãi suất mô phỏng phục vụ bài tập, không phải biểu lãi suất thật",
+  "san_pham_vay": [
+    {
+      "ma": "V01",
+      "ten": "Vay tiêu dùng",
+      "lai_suat_nam": 13.5,
+      "ky_han_toi_da_thang": 60,
+      "so_tien_toi_da": 300000000,
+      "phi_tra_truoc_han_phan_tram": 2
+    },
+    {
+      "ma": "V02",
+      "ten": "Vay mua xe",
+      "lai_suat_nam": 9.2,
+      "ky_han_toi_da_thang": 84,
+      "so_tien_toi_da": 1500000000,
+      "phi_tra_truoc_han_phan_tram": 1.5
+    },
+    {
+      "ma": "V03",
+      "ten": "Vay mua nhà",
+      "lai_suat_nam": 8.4,
+      "ky_han_toi_da_thang": 300,
+      "so_tien_toi_da": 5000000000,
+      "phi_tra_truoc_han_phan_tram": 1
+    }
+  ],
+  "ca_kiem_thu": [
+    {
+      "ma_ca": "L01",
+      "so_tien_vay": 100000000,
+      "lai_suat_nam": 13.5,
+      "so_ky_thang": 12,
+      "tra_hang_thang_lam_tron": 8955203,
+      "tong_tra": 107462433,
+      "tong_lai": 7462433,
+      "phuong_phap": "Niên kim (trả góp đều): A = P·r/(1−(1+r)^−n), r = lãi suất năm/12"
+    },
+    {
+      "ma_ca": "L02",
+      "so_tien_vay": 300000000,
+      "lai_suat_nam": 13.5,
+      "so_ky_thang": 36,
+      "tra_hang_thang_lam_tron": 10180586,
+      "tong_tra": 366501103,
+      "tong_lai": 66501103,
+      "phuong_phap": "Niên kim (trả góp đều): A = P·r/(1−(1+r)^−n), r = lãi suất năm/12"
+    },
+    {
+      "ma_ca": "L03",
+      "so_tien_vay": 800000000,
+      "lai_suat_nam": 9.2,
+      "so_ky_thang": 60,
+      "tra_hang_thang_lam_tron": 16684445,
+      "tong_tra": 1001066691,
+      "tong_lai": 201066691,
+      "phuong_phap": "Niên kim (trả góp đều): A = P·r/(1−(1+r)^−n), r = lãi suất năm/12"
+    },
+    {
+      "ma_ca": "L04",
+      "so_tien_vay": 2000000000,
+      "lai_suat_nam": 8.4,
+      "so_ky_thang": 240,
+      "tra_hang_thang_lam_tron": 17230090,
+      "tong_tra": 4135221578,
+      "tong_lai": 2135221578,
+      "phuong_phap": "Niên kim (trả góp đều): A = P·r/(1−(1+r)^−n), r = lãi suất năm/12"
+    },
+    {
+      "ma_ca": "L05",
+      "so_tien_vay": 50000000,
+      "lai_suat_nam": 0,
+      "so_ky_thang": 10,
+      "tra_hang_thang_lam_tron": 5000000,
+      "tong_tra": 50000000,
+      "tong_lai": 0,
+      "phuong_phap": "Niên kim (trả góp đều): A = P·r/(1−(1+r)^−n), r = lãi suất năm/12"
+    }
+  ]
+}

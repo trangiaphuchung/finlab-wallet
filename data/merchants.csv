@@ -1,0 +1,121 @@
+merchant_id,ten_don_vi,mcc,nganh,tinh_thanh,chap_nhan_vietqr
+DV0001,Cửa hàng tiện lợi FinLab 001,5411,Siêu thị,Hà Nội,Không
+DV0002,Điện máy FinLab 002,5732,Điện tử,An Giang,Không
+DV0003,Tiền nước FinLab 003,4900,Tiện ích,Đồng Nai,Có
+DV0004,Học phí FinLab 004,8220,Giáo dục,Nghệ An,Có
+DV0005,Internet FinLab 005,4900,Tiện ích,TP. Hồ Chí Minh,Có
+DV0006,Nhà thuốc FinLab 006,5912,Y tế,TP. Hồ Chí Minh,Không
+DV0007,Homestay FinLab 007,7011,Lưu trú,Hải Phòng,Không
+DV0008,Cà phê FinLab 008,5812,Ăn uống,Hải Phòng,Không
+DV0009,Trà sữa FinLab 009,5812,Ăn uống,Cần Thơ,Có
+DV0010,Cửa hàng tiện lợi FinLab 010,5411,Siêu thị,Thái Nguyên,Có
+DV0011,Taxi FinLab 011,4121,Di chuyển,Huế,Không
+DV0012,Cà phê FinLab 012,5812,Ăn uống,Đà Nẵng,Không
+DV0013,Cửa hàng thời trang FinLab 013,5651,Thời trang,An Giang,Không
+DV0014,Homestay FinLab 014,7011,Lưu trú,Quảng Ninh,Có
+DV0015,Tiền điện FinLab 015,4900,Tiện ích,Đà Nẵng,Có
+DV0016,Trà sữa FinLab 016,5812,Ăn uống,Đồng Nai,Có
+DV0017,Taxi FinLab 017,4121,Di chuyển,Khánh Hòa,Có
+DV0018,Tiền nước FinLab 018,4900,Tiện ích,Cần Thơ,Có
+DV0019,Homestay FinLab 019,7011,Lưu trú,Khánh Hòa,Có
+DV0020,Homestay FinLab 020,7011,Lưu trú,Khánh Hòa,Có
+DV0021,Điện máy FinLab 021,5732,Điện tử,Hà Nội,Có
+DV0022,Cà phê FinLab 022,5812,Ăn uống,Đồng Nai,Không
+DV0023,Tiền điện FinLab 023,4900,Tiện ích,Hà Nội,Không
+DV0024,Gọi xe FinLab 024,4121,Di chuyển,Nghệ An,Không
+DV0025,Taxi FinLab 025,4121,Di chuyển,Huế,Có
+DV0026,Khách sạn FinLab 026,7011,Lưu trú,Khánh Hòa,Có
+DV0027,Homestay FinLab 027,7011,Lưu trú,Thái Nguyên,Có
+DV0028,Điện máy FinLab 028,5732,Điện tử,Thái Nguyên,Có
+DV0029,Siêu thị mini FinLab 029,5411,Siêu thị,Hà Nội,Có
+DV0030,Nhà hàng FinLab 030,5812,Ăn uống,Khánh Hòa,Không
+DV0031,Tiền nước FinLab 031,4900,Tiện ích,An Giang,Không
+DV0032,Siêu thị mini FinLab 032,5411,Siêu thị,Huế,Có
+DV0033,Internet FinLab 033,4900,Tiện ích,Đồng Nai,Có
+DV0034,Gọi xe FinLab 034,4121,Di chuyển,Khánh Hòa,Có
+DV0035,Cửa hàng thời trang FinLab 035,5651,Thời trang,Khánh Hòa,Có
+DV0036,Cửa hàng điện thoại FinLab 036,5732,Điện tử,Khánh Hòa,Có
+DV0037,Tiền nước FinLab 037,4900,Tiện ích,Hà Nội,Không
+DV0038,Cửa hàng thời trang FinLab 038,5651,Thời trang,An Giang,Không
+DV0039,Homestay FinLab 039,7011,Lưu trú,Thái Nguyên,Có
+DV0040,Cửa hàng thời trang FinLab 040,5651,Thời trang,Lâm Đồng,Không
+DV0041,Cửa hàng điện thoại FinLab 041,5732,Điện tử,Huế,Không
+DV0042,Cửa hàng thời trang FinLab 042,5651,Thời trang,Khánh Hòa,Không
+DV0043,Nhà thuốc FinLab 043,5912,Y tế,Hải Phòng,Có
+DV0044,Nhà thuốc FinLab 044,5912,Y tế,Huế,Không
+DV0045,Gọi xe FinLab 045,4121,Di chuyển,Cần Thơ,Có
+DV0046,Khách sạn FinLab 046,7011,Lưu trú,Huế,Có
+DV0047,Trung tâm ngoại ngữ FinLab 047,8220,Giáo dục,Quảng Ninh,Có
+DV0048,Homestay FinLab 048,7011,Lưu trú,TP. Hồ Chí Minh,Có
+DV0049,Tiền nước FinLab 049,4900,Tiện ích,Thái Nguyên,Có
+DV0050,Nhà thuốc FinLab 050,5912,Y tế,Lâm Đồng,Có
+DV0051,Nhà thuốc FinLab 051,5912,Y tế,Đồng Nai,Có
+DV0052,Quán phở FinLab 052,5812,Ăn uống,An Giang,Không
+DV0053,Taxi FinLab 053,4121,Di chuyển,Nghệ An,Có
+DV0054,Nhà thuốc FinLab 054,5912,Y tế,Khánh Hòa,Không
+DV0055,Siêu thị mini FinLab 055,5411,Siêu thị,Bắc Ninh,Có
+DV0056,Internet FinLab 056,4900,Tiện ích,Khánh Hòa,Có
+DV0057,Tiền điện FinLab 057,4900,Tiện ích,TP. Hồ Chí Minh,Có
+DV0058,Cửa hàng thời trang FinLab 058,5651,Thời trang,Cần Thơ,Có
+DV0059,Cửa hàng tiện lợi FinLab 059,5411,Siêu thị,Hải Phòng,Có
+DV0060,Trung tâm ngoại ngữ FinLab 060,8220,Giáo dục,An Giang,Không
+DV0061,Quán phở FinLab 061,5812,Ăn uống,Bắc Ninh,Có
+DV0062,Cửa hàng tiện lợi FinLab 062,5411,Siêu thị,Hà Nội,Có
+DV0063,Điện máy FinLab 063,5732,Điện tử,TP. Hồ Chí Minh,Không
+DV0064,Cửa hàng tiện lợi FinLab 064,5411,Siêu thị,Khánh Hòa,Không
+DV0065,Tiền điện FinLab 065,4900,Tiện ích,Nghệ An,Không
+DV0066,Cửa hàng tiện lợi FinLab 066,5411,Siêu thị,Đồng Nai,Có
+DV0067,Cửa hàng thời trang FinLab 067,5651,Thời trang,Đồng Nai,Có
+DV0068,Siêu thị mini FinLab 068,5411,Siêu thị,Khánh Hòa,Không
+DV0069,Nhà thuốc FinLab 069,5912,Y tế,Lâm Đồng,Có
+DV0070,Homestay FinLab 070,7011,Lưu trú,Hải Phòng,Không
+DV0071,Cửa hàng điện thoại FinLab 071,5732,Điện tử,Nghệ An,Có
+DV0072,Taxi FinLab 072,4121,Di chuyển,Khánh Hòa,Có
+DV0073,Trà sữa FinLab 073,5812,Ăn uống,Đà Nẵng,Có
+DV0074,Điện máy FinLab 074,5732,Điện tử,Đà Nẵng,Có
+DV0075,Gọi xe FinLab 075,4121,Di chuyển,Nghệ An,Có
+DV0076,Nhà thuốc FinLab 076,5912,Y tế,Khánh Hòa,Có
+DV0077,Trung tâm ngoại ngữ FinLab 077,8220,Giáo dục,Khánh Hòa,Có
+DV0078,Tiền nước FinLab 078,4900,Tiện ích,Hải Phòng,Không
+DV0079,Homestay FinLab 079,7011,Lưu trú,Hải Phòng,Có
+DV0080,Cửa hàng thời trang FinLab 080,5651,Thời trang,Bắc Ninh,Có
+DV0081,Khách sạn FinLab 081,7011,Lưu trú,Đồng Nai,Có
+DV0082,Trung tâm ngoại ngữ FinLab 082,8220,Giáo dục,Nghệ An,Có
+DV0083,Nhà hàng FinLab 083,5812,Ăn uống,Huế,Không
+DV0084,Trà sữa FinLab 084,5812,Ăn uống,Lâm Đồng,Không
+DV0085,Cửa hàng thời trang FinLab 085,5651,Thời trang,An Giang,Có
+DV0086,Trà sữa FinLab 086,5812,Ăn uống,Bắc Ninh,Có
+DV0087,Cửa hàng thời trang FinLab 087,5651,Thời trang,TP. Hồ Chí Minh,Có
+DV0088,Nhà thuốc FinLab 088,5912,Y tế,Huế,Có
+DV0089,Internet FinLab 089,4900,Tiện ích,Đà Nẵng,Không
+DV0090,Điện máy FinLab 090,5732,Điện tử,TP. Hồ Chí Minh,Không
+DV0091,Cửa hàng tiện lợi FinLab 091,5411,Siêu thị,TP. Hồ Chí Minh,Không
+DV0092,Homestay FinLab 092,7011,Lưu trú,Đà Nẵng,Có
+DV0093,Cửa hàng điện thoại FinLab 093,5732,Điện tử,TP. Hồ Chí Minh,Có
+DV0094,Điện máy FinLab 094,5732,Điện tử,Hà Nội,Có
+DV0095,Internet FinLab 095,4900,Tiện ích,Đồng Nai,Có
+DV0096,Siêu thị mini FinLab 096,5411,Siêu thị,Huế,Không
+DV0097,Siêu thị mini FinLab 097,5411,Siêu thị,Đà Nẵng,Có
+DV0098,Cửa hàng tiện lợi FinLab 098,5411,Siêu thị,TP. Hồ Chí Minh,Không
+DV0099,Điện máy FinLab 099,5732,Điện tử,Lâm Đồng,Có
+DV0100,Cửa hàng điện thoại FinLab 100,5732,Điện tử,Khánh Hòa,Có
+DV0101,Nhà thuốc FinLab 101,5912,Y tế,Đồng Nai,Có
+DV0102,Học phí FinLab 102,8220,Giáo dục,Cần Thơ,Có
+DV0103,Trà sữa FinLab 103,5812,Ăn uống,An Giang,Có
+DV0104,Homestay FinLab 104,7011,Lưu trú,Bắc Ninh,Có
+DV0105,Học phí FinLab 105,8220,Giáo dục,TP. Hồ Chí Minh,Có
+DV0106,Khách sạn FinLab 106,7011,Lưu trú,Thái Nguyên,Không
+DV0107,Cửa hàng thời trang FinLab 107,5651,Thời trang,An Giang,Có
+DV0108,Tiền điện FinLab 108,4900,Tiện ích,Nghệ An,Có
+DV0109,Nhà thuốc FinLab 109,5912,Y tế,Huế,Không
+DV0110,Internet FinLab 110,4900,Tiện ích,Bắc Ninh,Không
+DV0111,Khách sạn FinLab 111,7011,Lưu trú,Bắc Ninh,Có
+DV0112,Trà sữa FinLab 112,5812,Ăn uống,Thái Nguyên,Có
+DV0113,Nhà thuốc FinLab 113,5912,Y tế,Nghệ An,Có
+DV0114,Homestay FinLab 114,7011,Lưu trú,Đồng Nai,Có
+DV0115,Gọi xe FinLab 115,4121,Di chuyển,Cần Thơ,Không
+DV0116,Cà phê FinLab 116,5812,Ăn uống,Thái Nguyên,Có
+DV0117,Gọi xe FinLab 117,4121,Di chuyển,Khánh Hòa,Có
+DV0118,Trà sữa FinLab 118,5812,Ăn uống,Đà Nẵng,Có
+DV0119,Tiền nước FinLab 119,4900,Tiện ích,Quảng Ninh,Không
+DV0120,Nhà thuốc FinLab 120,5912,Y tế,Đồng Nai,Không
